@@ -1,0 +1,5 @@
+# Introduction
+The core gameplay for Infinitris2 is based around the concept of opacity. Normally, placing a block would result in the corresponding cells being filled immediately. Blocks placed within a cell will instead contribute to the opacity of that cell. Each cell requires a certain amount of opacity to be accumulated before it counts as being filled. By adjusting the opacity a player contributes per block placed, the game can reward skilled players and punish those who make mistakes or are actively trying to sabotage the game.
+
+# Affecting Player Opacity
+Once the mechanics have been decided, this section will provide a breakdown of how player opacity (opacity rating) can be changed. When line clears occur, credit for the clear will be assigned based on opacity contributions to cleared cells. Players who were actively contributing to the clear by having opacity in the majority of the cells will be rewarded with a higher opacity rating.
