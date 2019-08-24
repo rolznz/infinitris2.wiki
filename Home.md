@@ -5,3 +5,6 @@ Overview:
 
 In-depth Mechanics:
 * [Score](https://github.com/rolznz/infinitris2/wiki/Score)
+
+Other Information
+* [Infinitris.io](https://github.com/rolznz/infinitris2/wiki/Infinitris.io)
