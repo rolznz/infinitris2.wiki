@@ -6,6 +6,7 @@ Overview:
 
 In-depth Mechanics:
 * [Score](https://github.com/rolznz/infinitris2/wiki/Score)
+* [Networking](https://github.com/rolznz/infinitris2/wiki/Networking)
 
 Other Information
 * [Infinitris.io](https://github.com/rolznz/infinitris2/wiki/Infinitris.io)
