@@ -1,5 +1,3 @@
-# Infinitris.io
-
 # About
 Infinitris is a massively multiplayer falling block puzzle game. Place blocks on a giant grid that expands and contracts based on the number of players ingame. Score points by helping to create and clear lines, and chat with other players in real time. Cooperate or sabotage? it's up to you.
 
