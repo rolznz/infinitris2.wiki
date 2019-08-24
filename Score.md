@@ -20,7 +20,7 @@
     block.cells.forEach(cell => cell.scores[block.playerId] += block.score / block.cells.length);
 ```
 
-* When a lines is cleared, score is transferred from its cells to their owners.
+* When a line is cleared, score is transferred from its cells to their owners.
 
 ```javascript
     lineBonus = Math.pow(clearedLines.length, c);  // c = 2
