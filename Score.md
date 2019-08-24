@@ -30,11 +30,6 @@
                 players[playerId].score += score)));
 ```
 
-* Player score decreases over time (once per second)
-```javascript
-    players.forEach(player => player.score *= c);  // c = 0.95
-```
-
 * Players will reset if their score is too low. Their score will also be removed from all cells in the grid.
 ```javascript
     players
