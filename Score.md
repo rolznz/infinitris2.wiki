@@ -30,7 +30,7 @@
                 players[playerId].score += score)));
 ```
 
-* Player score decreases every second
+* Player score decreases over time (once per second)
 ```javascript
     players.forEach(player => player.score *= c);  // c = 0.95
 ```
@@ -40,4 +40,22 @@
     players
         .filter(player => player.score < player.initialScore * c)  // c = 0.25
         .forEach(resetPlayer);
+```
+
+* Cells can be in one of two possible states (dead or alive) which is based directly on the sum of the score within the cell.
+```javascript
+    cell.totalScore = cell.scores.reduce((a, b)=> a + b);
+    cell.isAlive = cell.totalScore > c;  // c = 1
+```
+
+* Cell score equalises with other neighbours over time (once per second)
+```javascript
+    cell.scores = [{scores: cell.scores, ratio: c1}, ...cell.neighbours.map(n => {scores: n.scores, ratio: c2}]  // c1 = 1, c2 = 0.25
+        .reduce(averageScores);  // merge scores based on ratio c1:c2
+```
+* Cell score equalises internally over time (once per second)
+```javascript
+    oldSum = 0, newSum = 0;
+    cell.scores.forEach(score => {oldSum += score; newSum += score * Math.exp(score * c)});
+    cell.scores = cell.scores.map(score => score * Math.exp(score * c) / newSum * oldSum);
 ```
