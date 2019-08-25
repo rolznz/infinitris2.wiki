@@ -1,7 +1,7 @@
 # Server Side
 The server runs at 30FPS and fires the following events.
 
-##  Events
+The server will send the following events:
 * Grid state (numRows, numCols, cells, players, blocks, collapse time)
 * Player joined (playerId, name, colour)
 * Player left (playerId)
@@ -19,7 +19,7 @@ The server runs at 30FPS and fires the following events.
 # Client side
 The client runs at 30 FPS but only changes grid state based on events from the server.
 
-## Events
+The client will send the following events:
 * Block position (x, y, rotation)
 * Block drop
 * Block placement request
