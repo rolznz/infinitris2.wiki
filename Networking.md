@@ -2,7 +2,7 @@
 The server runs at 30FPS and fires the following events.
 
 The server will send the following events:
-* Grid state (numRows, numCols, cells, players, blocks, collapse time)
+* Join room response (statusCode) + Initial state (newPlayerInfo, numRows, numCols, cells, existingPlayersInfo, blocks, collapse time)
 * Player joined (playerId, name, colour)
 * Player left (playerId)
 * Player died (playerId)
@@ -20,6 +20,7 @@ The server will send the following events:
 The client runs at 30 FPS but only changes grid state based on events from the server.
 
 The client will send the following events:
+* Join room request (roomId, playerName, colour)
 * Block position (x, y, rotation)
 * Block drop
 * Block placement request
